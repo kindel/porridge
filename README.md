@@ -37,6 +37,7 @@ The standalone page fetches `kindel/principles` from jsDelivr. A host that alrea
       dawn: "dawn.png",
       "delivery-hero": "delivery-hero.svg",
       gitlab: "gitlab.svg",
+      medtronic: "medtronic.svg",
       toyota: "toyota.svg"
     }
   };
