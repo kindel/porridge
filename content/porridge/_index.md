@@ -14,6 +14,7 @@ logos:
   dawn: dawn.png
   delivery-hero: delivery-hero.svg
   gitlab: gitlab.svg
+  medtronic: medtronic.svg
   toyota: toyota.svg
 backLabel: Back to the universal principles
 cardCta: Learn how to live it »
